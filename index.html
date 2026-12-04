@@ -6,8 +6,10 @@
 <title>Бунт (Bunt): открывашка интернета для Windows</title>
 <meta name="description" content="Бунт (Bunt) от belka-developer: открывашка интернета для Windows. Запрет для Discord, YouTube и Telegram, VLESS, WireGuard, AmneziaWG, FPTN и смена DNS в одном окне. Бесплатно, с открытым кодом.">
 <meta name="keywords" content="Бунт, Bunt, белка бунт, belka-developer, zapret, запрет Discord, YouTube, Telegram, VLESS, WireGuard, AmneziaWG, FPTN, DNS, обход блокировок">
+<link rel="canonical" href="https://bunt-app.github.io/">
 <meta name="theme-color" content="#05090f">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://bunt-app.github.io/">
 <meta property="og:title" content="Бунт (Bunt): открывашка интернета для Windows">
 <meta property="og:description" content="Discord, YouTube, Telegram, VLESS, WireGuard, FPTN и DNS в одном окне. Бесплатно, с открытым кодом.">
 <meta property="og:image" content="https://raw.githubusercontent.com/belka-developer/media-readme/main/bunt/screens/home.png">
@@ -135,7 +137,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <p class="sub">Подходит для Windows 10 и 11.</p>
 <ol class="steps">
 <li><span><b>Скачайте установщик</b> <code>Bunt_…_x64-setup.exe</code> на <a href="https://github.com/belka-developer/bunt/releases/latest" data-dl>странице релизов</a>.</span></li>
-<li><span><b>Запустите его.</b> Если Windows пишет «Система Windows защитила ваш компьютер», нажмите «Подробнее», затем «Выполнить в любом случае»: у программы пока нет платной подписи кода.</span></li>
+<li><span><b>Запустите его.</b> Проверьте, что файл скачан со страницы релизов этого проекта на GitHub. Исходный код открыт, его можно прочитать и собрать самому.</span></li>
 <li><span><b>Разрешите установку</b> в окне UAC: Бунт ставится для всех пользователей.</span></li>
 <li><span><b>Запустите Бунт.</b> Для запрета, VPN и DNS нужны права администратора: нажмите «Дать права» вверху окна.</span></li>
 </ol>
@@ -144,7 +146,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <section id="faq"><div class="wrap">
 <h2>Частые вопросы</h2><p class="sub">Если не нашли ответ, откройте <a href="https://github.com/belka-developer/bunt/issues">Issue</a> на GitHub.</p>
 <div class="faq">
-<details><summary>Это безопасно? Антивирус ругается</summary><p>Запрет использует драйвер WinDivert, и некоторые антивирусы относятся к нему настороженно. Файлы берутся только из официальных релизов проектов, а раздел «Безопасность» проверяет, что их не подменили. Исходный код открыт.</p></details>
+<details><summary>Это безопасно?</summary><p>Исходный код открыт: <a href="https://github.com/belka-developer/bunt">github.com/belka-developer/bunt</a>. Файлы компонентов берутся только из официальных релизов проектов-авторов, а раздел «Безопасность» внутри программы сверяет их с оригиналом. Скачивайте Бунт только со страницы релизов этого проекта на GitHub.</p></details>
 <details><summary>Можно включить два VPN сразу?</summary><p>Нет: FPTN, WireGuard и VLESS делят маршруты. Если включить второй, Бунт предложит выключить первый и сам вернёт сеть в исходное состояние.</p></details>
 <details><summary>Что если программа закрылась аварийно?</summary><p>При следующем запуске Бунт сам уберёт следы: маршруты, DNS и системный прокси.</p></details>
 <details><summary>Не работает запрет для Telegram</summary><p>Откройте вкладку Telegram и поставьте галочку «Выключить TLS для CF-прокси и CF-worker», затем сохраните.</p></details>
